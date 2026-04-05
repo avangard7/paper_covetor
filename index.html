@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="ru">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Пиратская Станция: Кто вернет 2.5 миллиарда?</title>
+    <style>
+        body {
+            background-color: #0d0d0d;
+            color: #fff;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            text-align: center;
+            margin: 0;
+            padding: 0;
+        }
+
+        .container {
+            margin: auto;
+            width: 800px;
+            padding: 50px 20px;
+        }
+
+        h1 {
+            color: #ff3e3e;
+            font-size: 3rem;
+            text-transform: uppercase;
+            margin-bottom: 10px;
+        }
+
+        .debt-box {
+            background: #1a1a1a;
+            border: 2px solid #ff3e3e;
+            display: inline-block;
+            padding: 20px 40px;
+            margin: 20px 0;
+            border-radius: 10px;
+            box-shadow: 0 0 20px rgba(255, 62, 62, 0.5);
+        }
+
+        .debt-amount {
+            font-size: 4rem;
+            font-weight: bold;
+            color: #fff;
+        }
+
+        .timer-box {
+            font-size: 1.5rem;
+            margin-top: 30px;
+            color: #aaa;
+        }
+
+        .timer-val {
+            color: #ff3e3e;
+            font-weight: bold;
+        }
+
+        .image-placeholder {
+            border: 5px solid #333;
+            margin: 30px auto;
+            max-width: 800px;
+            height: auto;
+        }
+
+        .footer {
+            margin-top: 50px;
+            font-size: 0.9rem;
+            color: #555;
+        }
+
+        .reward-info {
+            background: #ff3e3e;
+            color: #000;
+            font-weight: bold;
+            padding: 10px;
+            display: inline-block;
+            margin-top: 20px;
+            margin-bottom: 20px;
+            text-transform: uppercase;
+        }
+    </style>
+</head>
+
+<body>
+
+    <div class="container">
+        <h1>ИСПОЛНИТЕЛЬНОЕ ПРОИЗВОДСТВО</h1>
+        <p>По делу о сорванном контракте и "картонном Коветоре"</p>
+
+        <div class="debt-box">
+            <div style="font-size: 1.2rem; color: #ff3e3e;">ОБЩИЙ ДОЛГ КРОЛИКА ДЕНИСА:</div>
+            <div class="debt-amount">2 700 000 000 ISK</div>
+        </div>
+
+        <div class="reward-info">
+            ДЛЯ ЧАТА НА РОЗЫГРЫШ: 2 000 000 000 ISK
+        </div>
+
+        <!-- Твой скриншот или обложка -->
+
+        <div class="video-placeholder">
+            <video width="100%" controls>
+                <source src="Кто_вернет.mp4" type="video/mp4">
+                Ваш браузер не поддерживает воспроизведение видео.
+            </video>
+        </div>
+
+        <div class="timer-box">
+            ДЕНИС МОЛЧИТ УЖЕ:<br>
+            <span id="timer" class="timer-val">загрузка...</span>
+        </div>
+
+        <p style="margin-top: 40px; font-style: italic;">"Я не умею в контракты..." — (с) Денис</p>
+    </div>
+
+    <script>
+        // Дата кидка: 20 февраля 2026, 13:28
+        const scamDate = new Date("2026-02-20T13:28:00").getTime();
+
+        function updateTimer() {
+            const now = new Date().getTime();
+            const diff = now - scamDate;
+
+            const days = Math.floor(diff / (1000 * 60 * 60 * 24));
+            const hours = Math.floor((diff % (1000 * 60 * 60 * 24)) / (1000 * 60 * 60));
+            const minutes = Math.floor((diff % (1000 * 60 * 60)) / (1000 * 60));
+            const seconds = Math.floor((diff % (1000 * 60)) / 1000);
+
+            document.getElementById("timer").innerHTML =
+                days + "д " + hours + "ч " + minutes + "м " + seconds + "с";
+        }
+
+        setInterval(updateTimer, 1000);
+        updateTimer();
+    </script>
+
+    <div class="footer">
+        Официальный сайт коллекторского бюро "Пиратская Станция"
+    </div>
+
+</body>
+
+</html>
